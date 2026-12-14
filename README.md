@@ -10,7 +10,7 @@
 - `assets/home.css`：响应式样式。
 - `assets/Jiadong_Xu_CV.pdf`：供公开下载的 CV（已移除手机号），入口位于 Email 下方。
 - `assets/RealTwin-RL.pdf`：RealTwin-RL 的 8 页匿名投稿论文，供公开下载。
-- `assets/IntentReviewer.pdf`：IntentReviewer 的 11 页匿名投稿论文，供公开下载。
+- `assets/IntentReviewer.pdf`：IntentReviewer 的 11 页署名稿，已获 SANER 2027 录用。
 - `assets/favicon.svg`：网站图标。
 - `assets/profile.jpeg`：用户提供的个人照片。
 - `blog-2021.html`：原博客首页；旧文章、归档及资源保留原路径。
